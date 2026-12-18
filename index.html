@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Gubloo Play — Casual Games Crafted With Warmth</title>
-<meta name="description" content="Gubloo Play is an independent game studio building warm, handcrafted casual games for mobile players around the world.">
+<meta name="description" content="Gubloo Play is an independent game studio building warm, handcrafted mobile games. Maker of KissCue — Romantic Drama, vertical short dramas in one-minute episodes.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Karla:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -152,6 +152,31 @@
     content:"";position:absolute;inset:auto -30% -45% -30%;height:70%;
     background:radial-gradient(ellipse at 50% 0%,rgba(255,255,255,.20),transparent 65%);
   }
+  .app-art{
+    background:
+      radial-gradient(circle at 30% 25%,rgba(255,255,255,.16),transparent 45%),
+      linear-gradient(150deg,#2b211a 0%,#3d2a1e 55%,#1d1510 100%);
+    padding:7%;
+  }
+  .app-art:after{display:none}
+  .app-art img{
+    width:78%;border-radius:24%;display:block;
+    box-shadow:0 24px 54px rgba(0,0,0,.5),0 0 0 1px rgba(255,255,255,.12);
+  }
+  .feats{list-style:none;margin:24px 0 0;display:grid;gap:11px}
+  .feats li{position:relative;padding-left:24px;color:var(--ink-soft);font-size:.95rem}
+  .feats li:before{
+    content:"";position:absolute;left:0;top:.58em;width:9px;height:9px;border-radius:50%;
+    background:linear-gradient(140deg,var(--clay),var(--ochre));
+  }
+  .appmeta{display:flex;flex-wrap:wrap;gap:8px 20px;margin-top:26px;font-size:.86rem;color:var(--ink-soft)}
+  .appmeta b{color:var(--ink)}
+  .btn-play{
+    background:var(--ink);color:#fff;box-shadow:0 4px 0 #0f0a07;
+    display:inline-flex;align-items:center;gap:10px;
+  }
+  .btn-play:hover{transform:translateY(-2px);box-shadow:0 6px 0 #0f0a07;text-decoration:none}
+  .btn-play svg{width:17px;height:17px;flex:none}
 
   /* ---------- values ---------- */
   .values{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:34px}
@@ -265,25 +290,47 @@
 <section class="flagship" id="games">
   <div class="wrap flag-grid">
     <div>
-      <span class="kicker">Flagship Title</span>
-      <h2>Gubloo — a puzzle world that grows with you.</h2>
+      <span class="kicker">Now on Google Play</span>
+      <h2>KissCue — Romantic Drama</h2>
       <p>
-        Our flagship release blends match-and-clear puzzles with a light building layer.
-        Each level you finish restores a little more of the town, and each restored
-        corner unlocks a new mechanic instead of simply raising a number.
+        One-minute episodes, built for the commute. Every vertical episode is a complete,
+        heart-fluttering moment — constant plot twists, straight emotional delivery, and
+        characters you actually remember.
       </p>
       <p>
-        It is designed for short sessions, plays comfortably offline, and never
-        punishes you for putting the phone down mid-level.
+        Swipe up and down to move between episodes without breaking the story. Your place is
+        remembered, favourites are one tap away, and watched, unwatched and locked episodes
+        are clearly marked.
       </p>
+      <ul class="feats">
+        <li>Full-screen vertical playback — swipe to switch episodes</li>
+        <li>Auto-play picks up exactly where you left off</li>
+        <li>Favorites, episode list, HD quality and immersive audio</li>
+      </ul>
+      <div class="appmeta">
+        <span><b>4.4</b> &#9733; · 38 ratings on Google Play</span>
+        <span>Free · In-app purchases</span>
+        <span>Updated Dec 15, 2026</span>
+      </div>
       <div class="chips">
-        <span class="chip">Puzzle</span>
-        <span class="chip">Casual</span>
-        <span class="chip">Offline play</span>
-        <span class="chip">Free to start</span>
+        <span class="chip">Romance</span>
+        <span class="chip">Short drama</span>
+        <span class="chip">Vertical video</span>
+        <span class="chip">1-minute episodes</span>
+      </div>
+      <div class="btns" style="margin-top:30px">
+        <a class="btn btn-play"
+           href="https://play.google.com/store/apps/details?id=com.romance.adult.kisscue.and"
+           target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+          View on Google Play
+        </a>
+        <a class="btn btn-ghost" href="#contact">Report a bug</a>
       </div>
     </div>
-    <div class="art"><span>Gubloo</span></div>
+    <div class="art app-art">
+      <img src="assets/kisscue-icon.png" alt="KissCue – Romantic Drama app icon">
+    </div>
   </div>
 </section>
 
